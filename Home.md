@@ -21,3 +21,29 @@
 - [상시] 언제나 누구나 회의 오픈 가능. 
 - [상시] 마이크 ON
 ++ COMMIT, PR 등 모든 내용 가능 
+
+## ✔️ Code Convention
+1. Node.js 변수, 함수는 camelCase
+2. DataBase Colum은 snake_case
+3. Class PascalCase
+4. 상수 UpperCase_SNAKE_CASE
+
+- 파일명은 .(Dot)case로구분해서 적기
+
+```javascript
+// .prettierrc
+{
+  "singleQuote": true,
+  "semi": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "printWidth": 100,
+  "arrowParens": "always",
+  "orderedImports": true,
+  "bracketSpacing": true,
+  "jsxBracketSameLine": false
+}
+
+```
+
