@@ -7,7 +7,7 @@
 <summary>📝 회의록</summary>
 <div markdown="1">
 
-- [[🧾 팀 회의록 |🧾-DAY-1-팀-회의록]]
+- [[🧾 DAY 1 팀 회의록 |🧾-DAY-1-팀-회의록]]
 
 </div>
 </details>
