@@ -8,6 +8,7 @@
 <div markdown="1">
 
 - [[🧾 DAY 1 팀 회의록 |🧾-DAY-1-팀-회의록]]
+- [[🧾 DAY 2 팀 회의록 |🧾-DAY-2-팀-회의록]]
 
 </div>
 </details>
