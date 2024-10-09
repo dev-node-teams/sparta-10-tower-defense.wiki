@@ -1,5 +1,5 @@
 # DAY 2 
-> 2024.10.09(수)
+> 2024.10.09(수) - 한글날
 
 # 파일 분리
 - Layered Architecture Pattern(3계층) 적용
