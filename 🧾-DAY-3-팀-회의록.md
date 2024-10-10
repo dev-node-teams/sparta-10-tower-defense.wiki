@@ -45,3 +45,14 @@
     - 백엔드에 더욱 강점을 ? 
   - 전봉준
     - 유닛 테스트
+
+--------
+
+## 1차
+ 
+![image](https://github.com/user-attachments/assets/f96b7842-d509-40d2-9a17-a7b6829bb81c)
+
+## 2차 
+![image](https://github.com/user-attachments/assets/86ae874b-2aea-47f5-bd4e-bc3087782100)
+
+
